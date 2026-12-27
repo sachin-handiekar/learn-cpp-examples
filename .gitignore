@@ -1,0 +1,13 @@
+# Build output
+build*/
+*.o
+*.dSYM/
+a.out
+example
+
+# Files that some examples write
+shopping.txt
+numbers.txt
+note.txt
+
+.DS_Store
