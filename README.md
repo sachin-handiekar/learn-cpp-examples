@@ -76,3 +76,7 @@ A few programs contain a bug, because the article uses them to show what goes wr
 
 - The timings in Part 27 depend on your computer. Build those examples with `-O2`. The CMake build does this for you.
 - The examples were tested on macOS with Apple clang.
+
+## Licence
+
+You can use this code under the [MIT licence](LICENSE).
